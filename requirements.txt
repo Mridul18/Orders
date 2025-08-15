@@ -1,0 +1,57 @@
+ Functional Requirements
+1. Place Order API
+Endpoint: POST /orders
+
+Payload:
+
+json
+Copy
+Edit
+{
+  "customerId": "string",
+  "product": "string",
+  "quantity": integer
+}
+
+Behavior:
+
+Accepts an order.
+
+Validates input.
+
+Sends the order to a Kafka topic named order-placed.
+
+2. Order Processor (Kafka Consumer)
+Listens to the order-placed topic.
+
+On receiving an order:
+
+Assigns a random orderId.
+
+Sets status as "RECEIVED".
+
+Stores it in an in-memory data store (e.g., ConcurrentHashMap).
+
+3. Get All Orders API
+Endpoint: GET /orders
+
+Response:
+
+Returns a list of all processed orders.
+
+
+ Technical Constraints
+Use Kotlin.
+
+Use Spring Boot or Ktor.
+
+Integrate Apache Kafka for producing/consuming messages.
+
+Store orders in-memory (Map<Long, Order> or similar).
+
+Include minimal exception handling and logging.
+
+ Bonus (Optional)
+Add another Kafka topic order-confirmed that emits when the order is stored.
+
+Add filtering by customerId to the GET /orders endpoint.

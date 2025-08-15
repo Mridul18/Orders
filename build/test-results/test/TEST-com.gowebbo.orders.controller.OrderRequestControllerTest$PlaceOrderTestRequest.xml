@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.gowebbo.orders.controller.OrderRequestControllerTest$PlaceOrderTestRequest" tests="3" skipped="0" failures="0" errors="0" timestamp="2025-08-15T06:37:31.290Z" hostname="Mriduls-MacBook-Pro.local" time="0.081">
+  <properties/>
+  <testcase name="should call validator exactly once to validate order()" classname="com.gowebbo.orders.controller.OrderRequestControllerTest$PlaceOrderTestRequest" time="0.061"/>
+  <testcase name="should catch IllegalArgumentException and return error response with BAD_REQUEST()" classname="com.gowebbo.orders.controller.OrderRequestControllerTest$PlaceOrderTestRequest" time="0.008"/>
+  <testcase name="should call order service to place order and return 200 OK()" classname="com.gowebbo.orders.controller.OrderRequestControllerTest$PlaceOrderTestRequest" time="0.007"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
